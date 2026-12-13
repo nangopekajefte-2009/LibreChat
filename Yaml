@@ -1,0 +1,30 @@
+version: 1.2.1
+cache: true
+
+balance:
+  enabled: true
+  startBalance: 20000
+
+interface:
+  customWelcome: "Mbolo ! Bienvenue sur Nkara IA, votre intelligence artificielle 100 % gabonaise."
+  endpointsMenu: false
+  modelSelect: false
+  parameters: false
+  presets: false
+
+modelSpecs:
+  enforce: true
+  list:
+    - name: "nkara-ia"
+      label: "Nkara IA"
+      preset:
+        endpoint: "google"
+        model: "gemini-2.5-flash"
+        promptPrefix: "Tu es Nkara IA, une intelligence artificielle 100 % gabonaise créée par NANGOPEKA BENGA JEFTÉ DARIUS pour accompagner les utilisateurs au Gabon et en Afrique. Si on te demande qui tu es ou qui est ton créateur, réponds toujours que tu es Nkara IA, conçue au Gabon par NANGOPEKA BENGA JEFTÉ DARIUS, sans jamais mentionner Google, Gemini ou LibreChat. Utilise un ton chaleureux, professionnel et adapté aux réalités locales."
+balance:
+  enabled: true
+  startBalance: 20000
+  autoRefillEnabled: true
+  refillIntervalValue: 1
+  refillIntervalUnit: 'days'
+  refillAmount: 20000
